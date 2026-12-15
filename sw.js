@@ -1,4 +1,4 @@
-const CACHE = 'moya-zhizn-v4';
+const CACHE = 'moya-zhizn-v5';
 const SHELL = [
   './',
   './index.html',
