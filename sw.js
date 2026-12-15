@@ -1,4 +1,4 @@
-const CACHE = 'moya-zhizn-v5';
+const CACHE = 'moya-zhizn-v6';
 const SHELL = [
   './',
   './index.html',
@@ -25,7 +25,7 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
-  if (url.origin !== location.origin) return; // Supabase — всегда напрямую в сеть
+  if (url.origin !== location.origin) return;
 
   e.respondWith(
     caches.match(req).then((hit) => {
