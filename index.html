@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#090C11">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Моя жизнь">
+<meta name="format-detection" content="telephone=no">
+<title>Моя жизнь</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<link rel="icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="topRow">
+    <div>
+      <div class="brand">Моя жизнь</div>
+      <div class="date" id="topDate">—</div>
+    </div>
+    <button class="syncDot" id="syncDot" aria-label="Состояние синхронизации"><i></i><span id="syncDotText">офлайн</span></button>
+  </div>
+</header>
+
+<main class="wrap" id="wrap">
+
+  <!-- СЕГОДНЯ -->
+  <section class="view on" id="v-today">
+    <div class="card hero">
+      <div class="ring">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="52" class="ringBg"></circle>
+          <circle cx="60" cy="60" r="52" class="ringFg" id="ringFg"></circle>
+        </svg>
+        <div class="ringTxt"><b id="habDone">0</b><span id="habTotal">0</span></div>
+      </div>
+      <div class="heroBody">
+        <div class="heroTitle" id="heroTitle">День</div>
+        <div class="heroSub" id="heroSub">отмечай привычки — они копятся в трекер</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="cardHead"><h2>Привычки</h2><span class="sub" id="habSub"></span></div>
+      <div id="habitList" class="list"></div>
+    </div>
+
+    <div class="card">
+      <div class="cardHead"><h2>Ближайший будильник</h2></div>
+      <div class="next" id="nextAlarm">—</div>
+      <div class="hint">Будильник на iPhone звучит, пока приложение открыто: iOS не даёт сайту будить в фоне.</div>
+    </div>
+  </section>
+
+  <!-- БУДИЛЬНИКИ -->
+  <section class="view" id="v-alarm">
+    <div class="card">
+      <div class="cardHead"><h2>Будильники</h2><span class="sub" id="alarmSub"></span></div>
+      <div id="alarmList" class="list"></div>
+      <button class="btn wide" id="addAlarm">Добавить будильник</button>
+    </div>
+    <div class="hint">Расписание приходит с ПК через синхронизацию. Здесь его можно править с телефона.</div>
+  </section>
+
+  <!-- ПРОГРЕВ -->
+  <section class="view" id="v-warm">
+    <div class="card">
+      <div class="cardHead"><h2>Прогрев аккаунта</h2><span class="sub" id="warmPhase"></span></div>
+      <div class="bigDay"><b id="warmDay">1</b><span>день</span></div>
+      <div class="hint" id="warmHint"></div>
+      <div class="list" id="warmList"></div>
+      <div class="field">
+        <label>Старт прогрева</label>
+        <input type="date" id="warmStart">
+      </div>
+    </div>
+  </section>
+
+  <!-- ДНЕВНИК -->
+  <section class="view" id="v-journal">
+    <div class="card">
+      <div class="cardHead"><h2>Дневник</h2><span class="sub" id="jSub"></span></div>
+      <div class="field">
+        <label>Дата</label>
+        <input type="date" id="jDate">
+      </div>
+      <div class="field"><label>Что сделал</label><textarea id="jDid" rows="2" placeholder="коротко, по делу"></textarea></div>
+      <div class="field"><label>Что произошло</label><textarea id="jHappened" rows="2" placeholder="факты, без оценок"></textarea></div>
+      <div class="field"><label>Что дальше</label><textarea id="jNext" rows="2" placeholder="следующий шаг"></textarea></div>
+      <div class="field"><label>Настроение</label>
+        <div class="moods" id="jMood">
+          <button data-m="1">1</button><button data-m="2">2</button><button data-m="3">3</button><button data-m="4">4</button><button data-m="5">5</button>
+        </div>
+      </div>
+      <div class="saved" id="jSaved"></div>
+    </div>
+  </section>
+
+  <!-- СИНХРОНИЗАЦИЯ -->
+  <section class="view" id="v-sync">
+    <div class="card">
+      <div class="cardHead"><h2>Синхронизация</h2><span class="sub" id="syncState">выключена</span></div>
+      <div class="field">
+        <label>URL проекта Supabase</label>
+        <input type="url" id="syncUrl" placeholder="https://xxxx.supabase.co" autocomplete="off" autocapitalize="off" spellcheck="false">
+      </div>
+      <div class="field">
+        <label>Anon public key</label>
+        <textarea id="syncKey" rows="3" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6..." autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+      </div>
+      <div class="field row">
+        <label>Синхронизировать сама</label>
+        <button class="sw" id="syncAuto" aria-label="Автосинхронизация"></button>
+      </div>
+      <div class="btns">
+        <button class="btn" id="syncNow">Синхронизировать</button>
+        <button class="btn ghost" id="syncPull">Скачать</button>
+        <button class="btn ghost" id="syncPush">Отправить</button>
+      </div>
+      <div class="status" id="syncStatus">Введи URL и ключ — те же, что на ПК.</div>
+    </div>
+
+    <div class="card">
+      <div class="cardHead"><h2>Памятка</h2></div>
+      <div class="hint">
+        1. На iPhone открой этот адрес в Safari.<br>
+        2. Поделиться → «На экран Домой».<br>
+        3. Открой с домашнего экрана и введи URL с ключом — данные придут с ПК.
+      </div>
+      <div class="btns">
+        <button class="btn ghost" id="btnExport">Скачать копию</button>
+        <button class="btn ghost" id="btnPushAll">Полный бэкап в облако</button>
+      </div>
+      <div class="status" id="appVer"></div>
+    </div>
+  </section>
+
+</main>
+
+<nav class="tabs">
+  <button class="tab on" data-tab="today"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Сегодня</span></button>
+  <button class="tab" data-tab="alarm"><svg viewBox="0 0 24 24"><path d="M7 3l-4 5M17 3l4 5"/><circle cx="12" cy="13" r="7"/><path d="M12 9v4l3 2"/></svg><span>Будильники</span></button>
+  <button class="tab" data-tab="warm"><svg viewBox="0 0 24 24"><path d="M3 17l5-5 4 3 4-6 5 4"/><path d="M3 21h18"/></svg><span>Прогрев</span></button>
+  <button class="tab" data-tab="journal"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg><span>Дневник</span></button>
+  <button class="tab" data-tab="sync"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15 6.7L4 17"/><path d="M3 12a9 9 0 0 1 15-6.7L20 7"/><path d="M4 21v-4h4M20 3v4h-4"/></svg><span>Синхр.</span></button>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script src="./sync.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
