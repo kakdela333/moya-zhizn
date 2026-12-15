@@ -60,6 +60,7 @@
   function errText(e) {
     var m = String((e && e.message) || e || '');
     if (/Failed to fetch|NetworkError|Load failed/i.test(m)) return 'Нет связи с Supabase';
+    if (/42501|permission denied/i.test(m)) return 'Нет прав у таблицы: выполни GRANT из supabase.sql';
     if (/^401|401/.test(m)) return 'Ключ не подошёл: нужен Publishable key (sb_publishable_...) или legacy anon';
     if (/^404|404/.test(m)) return 'Таблица life_state не найдена — выполни SQL из инструкции';
     if (/^400|400/.test(m)) return 'Supabase отклонил запрос: ' + m.slice(0, 120);
@@ -225,3 +226,4 @@
     stamp: stamp
   };
 })(window);
+
