@@ -1,1 +1,254 @@
-77u/Lyog0JzQvtGPINC20LjQt9C90Ywg4oCUINC+0LHRidCw0Y8g0YHQuNC90YXRgNC+0L3QuNC30LDRhtC40Y8g0YEgU3VwYWJhc2UgKFBvc3RnUkVTVCkuCiAgINCe0LTQuNC9INC00L7QutGD0LzQtdC90YIg0YHQvtGB0YLQvtGP0L3QuNGPID0g0L7QtNC90LAg0YHRgtGA0L7QutCwINGC0LDQsdC70LjRhtGLIGxpZmVfc3RhdGUgKGlkID0gJ21haW4nKS4KICAg0JLQvdGD0YLRgNC4INC00L7QutGD0LzQtdC90YLQsCDQttC40LLRkdGCIHN5bmMudXBkYXRlZF9hdCDigJQg0L/QviDQvdC10LzRgyDQuCDRgNC10YjQsNC10LwsINGH0YzRjyDQstC10YDRgdC40Y8g0L3QvtCy0LXQtS4gKi8KKGZ1bmN0aW9uIChnbG9iYWwpIHsKICAndXNlIHN0cmljdCc7CgogIHZhciBUQUJMRSA9ICdsaXZlX3N0YXRlJzsKICB2YXIgUk9XID0gJ21haW4nOwogIHZhciBDRkdfS0VZID0gJ216X3N5bmNfY2ZnX3YxJzsKCiAgZnVuY3Rpb24gdHJpbSh1KSB7IHJldHVybiBTdHJpbmcodSB8fCAnJykudHJpbSgpLnJlcGxhY2UoL1wvKyQvLCAnJyk7IH0KCiAgZnVuY3Rpb24gcmVhZHkoYykgewogICAgcmV0dXJuICEhKGMgJiYgL15odHRwcz86XC9cLy8udGVzdCh0cmltKGMudXJsKSkgJiYgU3RyaW5nKGMua2V5IHx8ICcnKS50cmltKCkubGVuZ3RoID4gMjApOwogIH0KCiAgZnVuY3Rpb24gaXNKd3QoaykgeyByZXR1cm4gL15leUovLnRlc3QoU3RyaW5nKGsgfHwgJycpLnRyaW0oKSk7IH0KCiAgZnVuY3Rpb24gaGVhZGVycyhjLCBleHRyYSkgewogICAgdmFyIGsgPSBTdHJpbmcoYy5rZXkgfHwgJycpLnRyaW0oKTsKICAgIHZhciBoID0gewogICAgICAnYXBpa2V5JzogaywKICAgICAgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJwogICAgfTsKICAgIC8qIHNiX3B1Ymxpc2hhYmxlXy4uLiDigJQg0L3QtSBKV1QuINCV0YHQu9C4INC/0YDQvtC00YPQsdC70LjRgNC+0LLQsNGC0Ywg0LXQs9C+INCyIEF1dGhvcml6YXRpb24sCiAgICAgICBTdXBhYmFzZSDQv9GA0L7QsdGD0LXRgiDQv9GA0L7Rh9C40YLQsNGC0Ywg0LXQs9C+INC60LDQuiBKV1Qg0Lgg0L7RgtCy0LXRh9Cw0LXRgiA0MDEuIExlZ2FjeSBhbm9uIChleUouLi4pIOKAlCDQvNC+0LbQvdC+LiAqLwogICAgaWYgKGlzSnd0KGspKSBoWydBdXRob3JpemF0aW9uJ10gPSAnQmVhcmVyICcgKyBrOwogICAgaWYgKGV4dHJhKSB7IGZvciAodmFyIHggaW4gZXh0cmEpIGhbeF0gPSBleHRyYVt4XTsgfQogICAgcmV0dXJuIGg7CiAgfQoKICBmdW5jdGlvbiBjZmdMb2FkKCkgewogICAgdHJ5IHsgcmV0dXJuIEpTT04ucGFyc2UobG9jYWxTdG9yYWdlLmdldEl0ZW0oQ0ZHX0tFWSkgfHwgJ3t9JykgfHwge307IH0gY2F0Y2ggKGUpIHsgcmV0dXJuIHt9OyB9CiAgfQogIGZ1bmN0aW9uIGNmZ1NhdmUoYykgewogICAgdHJ5IHsgbG9jYWxTdG9yYWdlLnNldEl0ZW0oQ0ZHX0tFWSwgSlNPTi5zdHJpbmdpZnkoYyB8fCB7fSkpOyB9IGNhdGNoIChlKSB7fQogIH0KCiAgZnVuY3Rpb24gc3RhbXAoZG9jLCBkZXZpY2UpIHsKICAgIGRvYy5zeW5jID0gZG9jLnN5bmMgfHwge307CiAgICBkb2Muc3luYy51cGRhdGVkX2F0ID0gbmV3IERhdGUoKS50b0lTT1N0cmluZygpOwogICAgZG9jLnN5bmMuZGV2aWNlID0gZGV2aWNlIHx8ICdhcHAnOwogICAgcmV0dXJuIGRvYzsKICB9CgogIGZ1bmN0aW9uIGRvY1RpbWUoZG9jKSB7CiAgICB2YXIgdCA9IGRvYyAmJiBkb2Muc3luYyAmJiBkb2Muc3luYy51cGRhdGVkX2F0OwogICAgdmFyIG1zID0gdCA/IERhdGUucGFyc2UodCkgOiAwOwogICAgcmV0dXJuIGlzTmFOKG1zKSA/IDAgOiBtczsKICB9CgogIGZ1bmN0aW9uIHJvd1RpbWUocm93KSB7CiAgICBpZiAoIXJvdykgcmV0dXJuIDA7CiAgICB2YXIgYSA9IGRvY1RpbWUocm93LnBheWxvYWQpOwogICAgdmFyIGIgPSByb3cudXBkYXRlZF9hdCA/IERhdGUucGFyc2Uocm93LnVwZGF0ZWRfYXQpIDogMDsKICAgIGlmIChpc05hTihiKSkgYiA9IDA7CiAgICByZXR1cm4gTWF0aC5tYXgoYSwgYik7CiAgfQoKICBmdW5jdGlvbiBlcnJUZXh0KGUpIHsKICAgIHZhciBtID0gU3RyaW5nKChlICYmIGUubWVzc2FnZSkgfHwgZSB8fCAnJyk7CiAgICBpZiAoL0ZhaWxlZCB0byBmZXRjaHxOZXR3b3JrRXJyb3J8TG9hZCBmYWlsZWQvaS50ZXN0KG0pKSByZXR1cm4gJ9Cd0LXRgiDRgdCy0Y/Qt9C4INGBIFN1cGFiYXNlJzsKICAgIGlmICgvNDI1MDF8cGVybWlzc2lvbiBkZW5pZWQvaS50ZXN0KG0pKSByZXR1cm4gJ9Cd0LXRgiDQv9GA0LDQsiDRgyDRgtCw0LHQu9C40YbRizog0LLRi9C/0L7Qu9C90LggR1JBTlQg0LjQtyBzdXBhYmFzZS5zcWwnOwogICAgaWYgKC9eNDAxfDQwMS8udGVzdChtKSkgcmV0dXJuICfQmtC70Y7RhyDQvdC1INC/0L7QtNC+0YjRkZ06INC90YPQttC10L0gUHVibGlzaGFibGUga2V5IChzYl9wdWJsaXNoYWJsZV8uLi4pINC40LvQuCBsZWdhY3kgYW5vbic7CiAgICBpZiAoL140MDR8NDA0Ly50ZXN0KG0pKSByZXR1cm4gJ9Ci0LDQsdC70LjRhtCwIGxpZmVfc3RhdGUg0L3QtSDQvdCw0LnQtNC10L3QsCDigJQg0LLRi9C/0L7Qu9C90LggU1FMINC40Lcg0LjQvdGB0YLRgNGD0LrRhtC40LgnOwogICAgaWYgKC9eNDAwfDQwMC8udGVzdChtKSkgcmV0dXJuICdTdXBhYmFzZSDQvtGC0LrQu9C+0L3QuNC7INC30LDQv9GA0L7RgTogJyArIG0uc2xpY2UoMCwgMTIwKTsKICAgIHJldHVybiBtLnNsaWNlKDAsIDE2MCkgfHwgJ9Ce0YjQuNCx0LrQsCDRgdC40L3RhdGA0L7QvdC40LfQsNGG0LjQuCc7CiAgfQoKICBhc3luYyBmdW5jdGlvbiByZXF1ZXN0KGMsIHBhdGgsIG9wdHMpIHsKICAgIHZhciByZXMgPSBhd2FpdCBmZXRjaCh0cmltKGMudXJsKSArIHBhdGgsIE9iamVjdC5hc3NpZ24oeyBoZWFkZXJzOiBoZWFkZXJzKGMpIH0sIG9wdHMgfHwge30pKTsKICAgIHZhciB0ZXh0ID0gYXdhaXQgcmVzLnRleHQoKTsKICAgIGlmICghcmVzLm9rKSB0aHJvdyBuZXcgRXJyb3IocmVzLnN0YXR1cyArICcgJyArIHRleHQuc2xpY2UoMCwgMjAwKSk7CiAgICByZXR1cm4gdGV4dCA/IEpTT04ucGFyc2UodGV4dCkgOiBudWxsOwogIH0KCiAgYXN5bmMgZnVuY3Rpb24gcHVsbChjKSB7CiAgICB2YXIgcm93cyA9IGF3YWl0IHJlcXVlc3QoYywgJy9yZXN0L3YxLycgKyBUQUJMR9SICsgJz9pZD1lcS4nICsgUk9XICsgJyZzZWxlY3Q9cGF5bG9hZCx1cGRhdGVkX2F0Jyk7CiAgICByZXR1cm4gKHJvd3MgJiYgcm93c1swXSkgPyByb3dzWzBdIDogbnVsbDsKICB9CgogIGFzeW5jIGZ1bmN0aW9uIHB1c2goYywgZG9jKSB7CiAgICBhd2FpdCByZXF1ZXN0KGMsICcvcmVzdC92MS8nICsgVEFCTEUgKyAnP29uX2NvbmZsaWN0PWlkJywgewogICAgICBtZXRob2Q6ICdQT1NUJywKICAgICAgaGVhZGVyczogaGVhZGVycyhjLCB7ICdQcmVmZXInOiAncmVzb2x1dGlvbj1tZXJnZS1kdXBsaWNhdGVzLHJldHVybj1taW5pbWFsJyB9KSwKICAgICAgYm9keTogSlNPTi5zdHJpbmdpZnkoW3sKICAgICAgICBpZDogUk9XLAogICAgICAgIHBheWxvYWQ6IGRvYywKICAgICAgICB1cGRhdGVkX2F0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkKICAgICAgfV0pCiAgICB9KTsKICB9CgogIC8qIGFkYXB0ZXI6IHsKICAgICAgIGdldERvYygpICAgICAgLT4g0YLQtdC60YPRidC40Lkg0LTQvtC60YPQvNC10L3RgiDRgdC+0YHRgtC+0Y/QvdC40Y8KICAgICAgIHNldERvYyhkb2MpICAgLT4g0L/RgNC40LzQtdC90LjRgtGMINC00L7QutGD0LzQtdC90YIg0LjQtyDQvtCx0LvQsNC60LAgKNGBINCx0Y3QutCw0L/QvtC8INC70L7QutCw0LvRjNC90L7Qs9C+KQogICAgICAgYmFja3VwKCkgICAgICAtPiDRgdC00LXQu9Cw0YLRjCDQu9C+0LrQsNC70YzQvdGL0Lkg0LHRjdC60LDQvyDQv9C10YDQtdC0INC/0LXRgNC10LfQsNC/0LjRgdGM0Y4KICAgICAgIGRldmljZSAgICAgICAgLT4gJ3BjJyB8ICdpcGhvbmUnCiAgICAgICBvblN0YXR1cyhzKSAgIC0+IHtzdGF0ZTonb2ZmJ3wnYnVzeSd8J29rJ3wnZXJyJywgdGV4dCwgYXR9CiAgICAgICBvbkRvY0NoYW5nZWQoKS0+INC/0LXRgNC10YDQuNGB0L7QstCw0YLRjCDQuNC90YLQtdGA0YTQtdC50YEg0L/QvtGB0LvQtSDQv9GA0LjRhdC+0LTQsCDQtNCw0L3QvdGL0YUKICAgICB9ICovCiAgZnVuY3Rpb24gY3JlYXRlKGFkYXB0ZXIpIHsKICAgIHZhciBidXN5ID0gZmFsc2U7CgogICAgZnVuY3Rpb24gc3RhdHVzKHN0YXRlLCB0ZXh0KSB7CiAgICAgIHRyeSB7IGFkYXB0ZXIub25TdGF0dXMoeyBzdGF0ZTogc3RhdGUsIHRleHQ6IHRleHQsIGF0OiBEYXRlLm5vdygpIH0pOyB9IGNhdGNoIChlKSB7fQogICAgfQoKICAgIGFzeW5jIGZ1bmN0aW9uIHN5bmMobW9kZSkgewogICAgICB2YXIgY2ZnID0gY2ZnTG9hZCgpOwogICAgICBpZiAoIXJlYWR5KGNmZykpIHsgc3RhdHVzKCdvZmYnLCAn0KHQuNC90YXRgNC+0L3QuNC30LDRhtC40Y8g0L3QtSDQvdCw0YHRgtGA0L7QtdC90LAnKTsgcmV0dXJuIGZhbHNlOyB9CiAgICAgIGlmIChidXN5KSByZXR1cm4gZmFsc2U7CiAgICAgIGJ1c3kgPSB0cnVlOwogICAgICBzdGF0dXMoJ2J1c3knLCAn0KHQuNC90YXRgNC+0L3QuNC30LjRgNGD0Y7igKYnKTsKICAgICAgdHJ5IHsKICAgICAgICB2YXIgbG9jYWwgPSBhZGFwdGVyLmdldERvYygpOwogICAgICAgIHZhciByb3cgPSBhd2FpdCBwdWxsKGNmZyk7CiAgICAgICAgdmFyIGx0ID0gZG9jVGltZShsb2NhbCk7CiAgICAgICAgdmFyIHJ0ID0gcm93VGltZShyb3cpOwoKICAgICAgICBpZiAoIXJvdyB8fCAhcm93LnBheWxvYWQpIHsKICAgICAgICAgIHN0YW1wKGxvY2FsLCBhZGFwdGVyLmRldmljZSk7CiAgICAgICAgICBhd2FpdCBwdXNoKGNmZywgbG9jYWwpOwogICAgICAgICAgYWRhcHRlci5zZXREb2MobG9jYWwpOwogICAgICAgICAgYWRhcHRlci5vbkRvY0NoYW5nZWQgJiYgYWRhcHRlci5vbkRvY0NoYW5nZWQoKTsKICAgICAgICAgIHN0YXR1cygnb2snLCAn0J7QsdC70LDQutC+INC/0YPRgdGC0L7QtSDigJQg0LfQsNC70LjQuyDQtNCw0L3QvdGL0LUg0YEg0Y3RgtC+0LPQviDRg9GB0YLRgNC+0LnRgdGC0LLQsCcpOwogICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfQoKICAgICAgICBpZiAocnQgPiBsdCArIDk5OSkgewogICAgICAgICAgYWRhcHRlci5iYWNrdXAgJiYgYWRhcHRlci5iYWNrdXAoKTsKICAgICAgICAgIHZhciByZW1vdGUgPSByb3cucGF5bG9hZDsKICAgICAgICAgIGFkYXB0ZXIuc2V0RG9jKHJlbW90ZSk7CiAgICAgICAgICBhZGFwdGVyLm9uRG9jQ2hhbmdlZCAmJiBhZGFwdGVyLm9uRG9jQ2hhbmdlZCgpOwogICAgICAgICAgc3RhdHVzKCdvaycsICfQl9Cw0LPRgNGD0LfQuNC7INGB0LLQtdC20YPRjiDQstC10YDRgdC40Y4g0LjQtyDQvtCx0LvQsNC60LAnKTsKICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0KCiAgICAgICAgaWYgKGx0ID4gcnQgKyA5OTkpIHsKICAgICAgICAgIHZhciBkb2MgPSBsb2NhbDsKICAgICAgICAgIGlmICghZG9jLnN5bmMgfHwgIWRvYy5zeW5jLnVwZGF0ZWRfYXQpIHN0YW1wKGRvYywgYWRhcHRlci5kZXZpY2UpOwogICAgICAgICAgYXdhaXQgcHVzaChjZmcsIGRvYyk7CiAgICAgICAgICBhZGFwdGVyLnNldERvYyhkb2MpOwogICAgICAgICAgYWRhcHRlci5vbkRvY0NoYW5nZWQgJiYgYWRhcHRlci5vbkRvY0NoYW5nZWQoKTsKICAgICAgICAgIHN0YXR1cygnb2snLCAn0J7RgtC/0YDQsNCy0LjQuyDRgdCy0L7QuCDQuNC30LzQtdC90LXQvdC40Y8g0LIg0L7QsdC70LDQutC+Jyk7CiAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICB9CgogICAgICAgIHN0YXR1cygnb2snLCAn0KPQttC1INGB0LjQvdGF0YDQvtC90L3QvicpOwogICAgICAgIHJldHVybiB0cnVlOwogICAgICB9IGNhdGNoIChlKSB7CiAgICAgICAgc3RhdHVzKCdlcnInLCBlcnJUZXh0KGUpKTsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgIH0gZmluYWxseSB7CiAgICAgICAgYnVzeSA9IGZhbHNlOwogICAgICB9CiAgICB9CgogICAgYXN5bmMgZnVuY3Rpb24gcHVzaE9ubHkoKSB7CiAgICAgIHZhciBjZmcgPSBjZmdMb2FkKCk7CiAgICAgIGlmICghcmVhZHkoY2ZnKSkgeyBzdGF0dXMoJ29mZicsICfQodC40L3RhdGA0L7QvdC40LfQsNGG0LjRjyDQvdC1INC90LDRgdGC0YDQvtC10L3QsCcpOyByZXR1cm4gZmFsc2U7IH0KICAgICAgaWYgKGJ1c3kpIHJldHVybiBmYWxzZTsKICAgICAgYnVzeSA9IHRydWU7CiAgICAgIHN0YXR1cygnYnVzeScsICfQntGC0L/RgNCw0LLQu9GP0Y7igKYnKTsKICAgICAgdHJ5IHsKICAgICAgICB2YXIgZG9jID0gYWRhcHRlci5nZXREb2MoKTsKICAgICAgICBzdGFtcChkb2MsIGFkYXB0ZXIuZGV2aWNlKTsKICAgICAgICBhZGFwdGVyLnNldERvYyhkb2MpOwogICAgICAgIGF3YWl0IHB1c2goY2ZnLCBkb2MpOwogICAgICAgIHN0YXR1cygnb2snLCAn0J7RgtC/0YDQsNCy0LvQtdC90L4g0LIg0L7QsdC70LDQutC+Jyk7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgICBzdGF0dXMoJ2VycicsIGVyclRleHQoZSkpOwogICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgfSBmaW5hbGx5IHsKICAgICAgICBidXN5ID0gZmFsc2U7CiAgICAgIH0KICAgIH0KCiAgICBhc3luYyBmdW5jdGlvbiBwdWxsT25seSgpIHsKICAgICAgdmFyIGNmZyA9IGNmZ0xvYWQoKTsKICAgICAgaWYgKCFyZWFkeShjZmcpKSB7IHN0YXR1cygnb2ZmJywgJ9Ch0LjQvdGF0YDQvtC90LjQt9Cw0YbQuNGPINC90LUg0L3QsNGB0YLRgNC+0LXQvdCwJyk7IHJldHVybiBmYWxzZTsgfQogICAgICBpZiAoYnVzeSkgcmV0dXJuIGZhbHNlOwogICAgICBidXN5ID0gdHJ1ZTsKICAgICAgc3RhdHVzKCdidXN5JywgJ9Ch0LrQsNGH0LjQstCw0Y7igKYnKTsKICAgICAgdHJ5IHsKICAgICAgICB2YXIgcm93ID0gYXdhaXQgcHVsbChjZmcpOwogICAgICAgIGlmICghcm93IHx8ICFyb3cucGF5bG9hZCkgeyBzdGF0dXMoJ2VycicsICfQkiDQvtCx0LvQsNC60LUg0L/QvtC60LAg0L3QuNGH0LXQs9C+INC90LXRgicpOyByZXR1cm4gZmFsc2U7IH0KICAgICAgICBhZGFwdGVyLmJhY2t1cCAmJiBhZGFwdGVyLmJhY2t1cCgpOwogICAgICAgIGFkYXB0ZXIuc2V0RG9jKHJvdy5wYXlsb2FkKTsKICAgICAgICBhZGFwdGVyLm9uRG9jQ2hhbmdlZCAmJiBhZGFwdGVyLm9uRG9jQ2hhbmdlZCgpOwogICAgICAgIHN0YXR1cygnb2snLCAn0KHQutCw0YfQsNC90L4g0LjQtyDQvtCx0LvQsNC60LAnKTsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgfSBjYXRjaCAoZSkgewogICAgICAgIHN0YXR1cygnZXJyJywgZXJyVGV4dChlKSk7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICB9IGZpbmFsbHkgewogICAgICAgIGJ1c3kgPSBmYWxzZTsKICAgICAgfQogICAgfQoKICAgIHZhciB0aW1lciA9IG51bGw7CiAgICBmdW5jdGlvbiBhdXRvUHVzaCgpIHsKICAgICAgdmFyIGNmZyA9IGNmZ0xvYWQoKTsKICAgICAgaWYgKCFjZmcuZW5hYmxlZCB8fCAhcmVhZHkoY2ZnKSkgcmV0dXJuOwogICAgICBjbGVhclRpbWVvdXQodGltZXIpOwogICAgICB0aW1lciA9IHNldFRpbWVvdXQoZnVuY3Rpb24gKCkgeyBzeW5jKCdhdXRvJyk7IH0sIDI1MDApOwogICAgfQoKICAgIC8qINCQ0LLRgtC+0L3QvtC80L3QsNGPINGA0LDQsdC+0YLQsDog0YDQsNC3INCyINC80LjQvdGD0YLRgyDQuCDQv9GA0Lgg0LLQvtC30LLRgNCw0YLQtSDQsiDQv9GA0LjQu9C+0LbQtdC90LjQtSAtINGB0LDQvNC4INGC0Y/QvdC10Lwv0L7RgtC/0YDQsNCy0LvRj9C10LwsINC60L3QvtC/0LrQuCDQvdC1INC90YPQttC90YsuICovCiAgICB2YXIgYXV0b1RpbWVyID0gbnVsbDsKICAgIGZ1bmN0aW9uIHN0YXJ0QXV0bygpIHsKICAgICAgaWYgKGF1dG9UaW1lcikgcmV0dXJuOwogICAgICBhdXRvVGltZXIgPSBzZXRJbnRlcnZhbChmdW5jdGlvbiAoKSB7CiAgICAgICAgdmFyIGNmZyA9IGNmZ0xvYWQoKTsKICAgICAgICBpZiAoY2ZnLmVuYWJsZWQpIHN5bmMoJ2F1dG8nKTsKICAgICAgfSwgNjAwMDApOwogICAgICBpZiAodHlwZW9mIGRvY3VtZW50ICE9PSAndW5kZWZpbmVkJyAmJiBkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKSB7CiAgICAgICAgZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcigndmlzaWJpbGl0eWNoYW5nZScsIGZ1bmN0aW9uICgpIHsKICAgICAgICAgIGlmIChkb2N1bWVudC5oaWRkZW4pIHJldHVybjsKICAgICAgICAgIHZhciBjZmcgPSBjZmdMb2FkKCk7CiAgICAgICAgICBpZiAoY2ZnLmVuYWJsZWQpIHN5bmMoJ2ZvY3VzJyk7CiAgICAgICAgfSk7CiAgICAgIH0KICAgICAgaWYgKHR5cGVvZiB3aW5kb3cgIT09ICd1bmRlZmluZWQnICYmIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKSB7CiAgICAgICAgd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoJ2ZvY3VzJywgZnVuY3Rpb24gKCkgewogICAgICAgICAgdmFyIGNmZyA9IGNmZ0xvYWQoKTsKICAgICAgICAgIGlmIChjZmcuZW5hYmxlZCkgc3luYygnZm9jdXMnKTsKICAgICAgICB9KTsKICAgICAgfQogICAgfQogICAgc3RhcnRBdXRvKCk7CgogICAgcmV0dXJuIHsKICAgICAgc3luYzogc3luYywKICAgICAgcHVzaE9ubHk6IHB1c2hPbmx5LAogICAgICBwdWxsT25seTogcHVsbE9ubHksCiAgICAgIGF1dG9QdXNoOiBhdXRvUHVzaCwKICAgICAgc3RhcnRBdXRvOiBzdGFydEF1dG8sCiAgICAgIGNmZzogY2ZnTG9hZCwKICAgICAgc2F2ZUNmZzogZnVuY3Rpb24gKGMpIHsgY2ZnU2F2ZShjKTsgfSwKICAgICAgcmVhZHk6IGZ1bmN0aW9uICgpIHsgcmV0dXJuIHJlYWR5KGNmZ0xvYWQoKSk7IH0KICAgIH07CiAgfQoKICBnbG9iYWwuTVpTeW5jID0gewogICAgY3JlYXRlOiBjcmVhdGUsCiAgICBjZmc6IGNmZ0xvYWQsCiAgICBzYXZlQ2ZnOiBjZmdTYXZlLAogICAgcmVhZHk6IGZ1bmN0aW9uICgpIHsgcmV0dXJuIHJlYWR5KGNmZ0xvYWQoKSk7IH0sCiAgICBzdGFtcDogc3RhbXAKICB9Owp9KSh3aW5kb3cpOw0KDQo=
+/* Моя жизнь — общая синхронизация с Supabase (PostgREST).
+   Один документ состояния = одна строка таблицы life_state (id = 'main').
+   Внутри документа живёт sync.updated_at — по нему и решаем, чья версия новее. */
+(function (global) {
+  'use strict';
+
+  var TABLE = 'life_state';
+  var ROW = 'main';
+  var CFG_KEY = 'mz_sync_cfg_v1';
+
+  function trim(u) { return String(u || '').trim().replace(/\/+$/, ''); }
+
+  function ready(c) {
+    return !!(c && /^https?:\/\//.test(trim(c.url)) && String(c.key || '').trim().length > 20);
+  }
+
+  function isJwt(k) { return /^eyJ/.test(String(k || '').trim()); }
+
+  function headers(c, extra) {
+    var k = String(c.key || '').trim();
+    var h = {
+      'apikey': k,
+      'Content-Type': 'application/json'
+    };
+    /* sb_publishable_... — не JWT. Если продублировать его в Authorization,
+       Supabase пробует прочитать его как JWT и отвечает 401. Legacy anon (eyJ...) — можно. */
+    if (isJwt(k)) h['Authorization'] = 'Bearer ' + k;
+    if (extra) { for (var x in extra) h[x] = extra[x]; }
+    return h;
+  }
+
+  function cfgLoad() {
+    try { return JSON.parse(localStorage.getItem(CFG_KEY) || '{}') || {}; } catch (e) { return {}; }
+  }
+  function cfgSave(c) {
+    try { localStorage.setItem(CFG_KEY, JSON.stringify(c || {})); } catch (e) {}
+  }
+
+  function stamp(doc, device) {
+    doc.sync = doc.sync || {};
+    doc.sync.updated_at = new Date().toISOString();
+    doc.sync.device = device || 'app';
+    return doc;
+  }
+
+  function docTime(doc) {
+    var t = doc && doc.sync && doc.sync.updated_at;
+    var ms = t ? Date.parse(t) : 0;
+    return isNaN(ms) ? 0 : ms;
+  }
+
+  function rowTime(row) {
+    if (!row) return 0;
+    var a = docTime(row.payload);
+    var b = row.updated_at ? Date.parse(row.updated_at) : 0;
+    if (isNaN(b)) b = 0;
+    return Math.max(a, b);
+  }
+
+  function errText(e) {
+    var m = String((e && e.message) || e || '');
+    if (/Failed to fetch|NetworkError|Load failed/i.test(m)) return 'Нет связи с Supabase';
+    if (/42501|permission denied/i.test(m)) return 'Нет прав у таблицы: выполни GRANT из supabase.sql';
+    if (/^401|401/.test(m)) return 'Ключ не подошёл: нужен Publishable key (sb_publishable_...) или legacy anon';
+    if (/^404|404/.test(m)) return 'Таблица life_state не найдена — выполни SQL из инструкции';
+    if (/^400|400/.test(m)) return 'Supabase отклонил запрос: ' + m.slice(0, 120);
+    return m.slice(0, 160) || 'Ошибка синхронизации';
+  }
+
+  async function request(c, path, opts) {
+    var res = await fetch(trim(c.url) + path, Object.assign({ headers: headers(c) }, opts || {}));
+    var text = await res.text();
+    if (!res.ok) throw new Error(res.status + ' ' + text.slice(0, 200));
+    return text ? JSON.parse(text) : null;
+  }
+
+  async function pull(c) {
+    var rows = await request(c, '/rest/v1/' + TABLE + '?id=eq.' + ROW + '&select=payload,updated_at');
+    return (rows && rows[0]) ? rows[0] : null;
+  }
+
+  async function push(c, doc) {
+    await request(c, '/rest/v1/' + TABLE + '?on_conflict=id', {
+      method: 'POST',
+      headers: headers(c, { 'Prefer': 'resolution=merge-duplicates,return=minimal' }),
+      body: JSON.stringify([{
+        id: ROW,
+        payload: doc,
+        updated_at: new Date().toISOString()
+      }])
+    });
+  }
+
+  /* adapter: {
+       getDoc()      -> текущий документ состояния
+       setDoc(doc)   -> применить документ из облака (с бэкапом локального)
+       backup()      -> сделать локальный бэкап перед перезаписью
+       device        -> 'pc' | 'iphone'
+       onStatus(s)   -> {state:'off'|'busy'|'ok'|'err', text, at}
+       onDocChanged()-> перерисовать интерфейс после прихода данных
+     } */
+  function create(adapter) {
+    var busy = false;
+
+    function status(state, text) {
+      try { adapter.onStatus({ state: state, text: text, at: Date.now() }); } catch (e) {}
+    }
+
+    async function sync(mode) {
+      var cfg = cfgLoad();
+      if (!ready(cfg)) { status('off', 'Синхронизация не настроена'); return false; }
+      if (busy) return false;
+      busy = true;
+      status('busy', 'Синхронизирую…');
+      try {
+        var local = adapter.getDoc();
+        var row = await pull(cfg);
+        var lt = docTime(local);
+        var rt = rowTime(row);
+
+        if (!row || !row.payload) {
+          stamp(local, adapter.device);
+          await push(cfg, local);
+          adapter.setDoc(local);
+          adapter.onDocChanged && adapter.onDocChanged();
+          status('ok', 'Облако пустое — залил данные с этого устройства');
+          return true;
+        }
+
+        if (rt > lt + 999) {
+          adapter.backup && adapter.backup();
+          var remote = row.payload;
+          adapter.setDoc(remote);
+          adapter.onDocChanged && adapter.onDocChanged();
+          status('ok', 'Загрузил свежую версию из облака');
+          return true;
+        }
+
+        if (lt > rt + 999) {
+          var doc = local;
+          if (!doc.sync || !doc.sync.updated_at) stamp(doc, adapter.device);
+          await push(cfg, doc);
+          adapter.setDoc(doc);
+          adapter.onDocChanged && adapter.onDocChanged();
+          status('ok', 'Отправил свои изменения в облако');
+          return true;
+        }
+
+        status('ok', 'Уже синхронно');
+        return true;
+      } catch (e) {
+        status('err', errText(e));
+        return false;
+      } finally {
+        busy = false;
+      }
+    }
+
+    async function pushOnly() {
+      var cfg = cfgLoad();
+      if (!ready(cfg)) { status('off', 'Синхронизация не настроена'); return false; }
+      if (busy) return false;
+      busy = true;
+      status('busy', 'Отправляю…');
+      try {
+        var doc = adapter.getDoc();
+        stamp(doc, adapter.device);
+        adapter.setDoc(doc);
+        await push(cfg, doc);
+        status('ok', 'Отправлено в облако');
+        return true;
+      } catch (e) {
+        status('err', errText(e));
+        return false;
+      } finally {
+        busy = false;
+      }
+    }
+
+    async function pullOnly() {
+      var cfg = cfgLoad();
+      if (!ready(cfg)) { status('off', 'Синхронизация не настроена'); return false; }
+      if (busy) return false;
+      busy = true;
+      status('busy', 'Скачиваю…');
+      try {
+        var row = await pull(cfg);
+        if (!row || !row.payload) { status('err', 'В облаке пока ничего нет'); return false; }
+        adapter.backup && adapter.backup();
+        adapter.setDoc(row.payload);
+        adapter.onDocChanged && adapter.onDocChanged();
+        status('ok', 'Скачано из облака');
+        return true;
+      } catch (e) {
+        status('err', errText(e));
+        return false;
+      } finally {
+        busy = false;
+      }
+    }
+
+    var timer = null;
+    function autoPush() {
+      var cfg = cfgLoad();
+      if (!cfg.enabled || !ready(cfg)) return;
+      clearTimeout(timer);
+      timer = setTimeout(function () { sync('auto'); }, 2500);
+    }
+
+    /* Автономная работа: раз в минуту и при возврате в приложение —
+       сами тянем/отправляем, кнопки не нужны. */
+    var autoTimer = null;
+    function startAuto() {
+      if (autoTimer) return;
+      autoTimer = setInterval(function () {
+        var cfg = cfgLoad();
+        if (cfg.enabled) sync('auto');
+      }, 60000);
+      if (typeof document !== 'undefined' && document.addEventListener) {
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden) return;
+          var cfg = cfgLoad();
+          if (cfg.enabled) sync('focus');
+        });
+      }
+      if (typeof window !== 'undefined' && window.addEventListener) {
+        window.addEventListener('focus', function () {
+          var cfg = cfgLoad();
+          if (cfg.enabled) sync('focus');
+        });
+      }
+    }
+    startAuto();
+
+    return {
+      sync: sync,
+      pushOnly: pushOnly,
+      pullOnly: pullOnly,
+      autoPush: autoPush,
+      startAuto: startAuto,
+      cfg: cfgLoad,
+      saveCfg: function (c) { cfgSave(c); },
+      ready: function () { return ready(cfgLoad()); }
+    };
+  }
+
+  global.MZSync = {
+    create: create,
+    cfg: cfgLoad,
+    saveCfg: cfgSave,
+    ready: function () { return ready(cfgLoad()); },
+    stamp: stamp
+  };
+})(window);
