@@ -1,4 +1,4 @@
-﻿const CACHE = 'moya-zhizn-v3';
+const CACHE = 'moya-zhizn-v4';
 const SHELL = [
   './',
   './index.html',
@@ -6,9 +6,7 @@ const SHELL = [
   './app.js',
   './sync.js',
   './manifest.webmanifest',
-  './icons/icon-180.png',
-  './icons/icon-192.png',
-  './icons/icon-512.png'
+  './icons/icon-180.png'
 ];
 
 self.addEventListener('install', (e) => {
@@ -40,4 +38,3 @@ self.addEventListener('fetch', (e) => {
     })
   );
 });
-
